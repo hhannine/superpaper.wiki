@@ -17,9 +17,31 @@ In the right column the bent lines are fixed by adjusting the perspective of the
 
 
 ## How to configure these features
+All of these are only available in the "advanced span" mode.
 
 ### Bezel correction
+To configure your bezel sizes, look for the "Adjust bezel sizes" section in "Advanced wallpaper adjustment, which is in the rightmost column in the new UI. Once you enter the configuration a number of buttons show up in the preview at the display edges. Selecting any of these you can enter a bezel thickness in millimeters. Only bezels in between of displays are meaningful.
 
 ### Pixel density (PPI) correction
+Pixel density correction (example middle column) needs two things to work: correct display sizes and the positions of your displays relative to each other on your desk (to tell how you pixels are located in physical space and what size they are). Display sizes are detected automatically and shown in the preview; a warning is given if the detection fails and then you can enter correct sizes with the "Override detected sizes" button.
+
+To tell how your displays are positioned you use the "Positions" tool, the button for which is in the bottom right corner of the wallpaper preview panel. When you press it the display previews become drag-able and you adjust the guessed arrangement as needed. If you only have displays that are side-by-side and vertically aligned the guess should match your setup.
 
 ### Perspective correction
+
+Perspective settings are configured in the "Perspectives" dialog that opens from the button near the lower left corner. You'll need to measure your distance to one of the displays you consider central, though this can be done in relation to any of your displays, just choose the display that you use. Other details are explained in the configuration help pop-ups.
+
+Second vital thing is the rotation information about your displays. Angle signs are determined by the right hand rule around the axis, where the axis points up for swivels and left for tilts. This rule is explained in the configuration help. This probably isn't superbly exact and on the other hand is somewhat a matter of taste so this will likely need some trial and error to get the settings tuned in the way you like. The rotation angles are thought to be in relation to a flat display arrangement, like your displays were all wall mounted next to each other, all in a common plane.
+
+For swivels you can choose whether a display is rotated around its left or right edge, or not at all, and the angle it rotated by, in relation to the flat display arrangement. As for tilts, the axis is around the horizontal midline of the display, though for more accurate results you may tell how much the tilt axis of your display mount is offset in depth behind the screen. Then the tilt angle is (probably) a small one around this axis.
+
+In the above example I've chosen the left display as the central display. Viewer offset is 500mm in distance and 100mm (up) from the display's center. Rotation settings are:
+- Left display:
+  - No swivel
+  - Tilt angle 5 degrees
+  - Tilt axis depth offset 50mm
+- Right display:
+  - Swivel axis = Left (edge)
+  - Swivel angle = -35 degrees
+  - Tilt angle 5 degrees
+  - Tilt axis depth offset 50mm
