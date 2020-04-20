@@ -63,7 +63,7 @@ All of these are only available in the "advanced span" mode.
 To configure your bezel sizes, look for the "Adjust bezel sizes" section in "Advanced wallpaper adjustment, which is in the rightmost column in the new UI. Once you enter the configuration a number of buttons show up in the preview at the display edges. Selecting any of these you can enter a bezel thickness in millimeters. Only bezels in between of displays are meaningful.
 
 ### Pixel density (PPI) correction
-Pixel density correction (example middle column) needs two things to work: correct display sizes and the positions of your displays relative to each other on your desk (to tell how you pixels are located in physical space and what size they are). Display sizes are detected automatically and shown in the preview; a warning is given if the detection fails and then you can enter correct sizes with the "Override detected sizes" button.
+Pixel density correction needs two things to work: correct display sizes and the positions of your displays relative to each other on your desk (to tell how you pixels are located in physical space and what size they are). Display sizes are detected automatically and shown in the preview; a warning is given if the detection fails and then you can enter correct sizes with the "Override detected sizes" button.
 
 To tell how your displays are positioned you use the "Positions" tool, the button for which is in the bottom right corner of the wallpaper preview panel. When you press it the display previews become drag-able and you adjust the guessed arrangement as needed. If you only have displays that are side-by-side and vertically aligned the guess should match your setup.
 
