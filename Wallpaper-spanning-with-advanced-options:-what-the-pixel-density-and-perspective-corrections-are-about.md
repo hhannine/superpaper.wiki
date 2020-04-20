@@ -10,7 +10,7 @@ This page describes what the advanced spanning options of Superpaper do and how 
 
 ## What are these advanced spanning options
 
-Above you can see how the spanned wallpaper looks like on the display setup with different advanced options enabled. Left display is a 27" 4K monitor and the right one is a 25" 1440p display in portrait.
+Below you can see in three pairs of images how the spanned wallpaper looks like on the display setup with different advanced options enabled. Left display is a 27" 4K monitor and the right one is a 25" 1440p display in portrait. First we will look at how wallpapers are conventionally spanned.
 
 <!---
 ![](https://raw.githubusercontent.com/wiki/hhannine/superpaper/images/sunset-behind-moun-irl-simple.jpg)         |  ![](https://raw.githubusercontent.com/wiki/hhannine/superpaper/images/sunset-behind-moun-simple.png)
@@ -20,11 +20,11 @@ Simple wallpaper span  |  Wallpaper image
 
 ![](https://raw.githubusercontent.com/wiki/hhannine/superpaper/images/sunset-behind-moun-irl-simple.jpg)|  
 :-------------------------:|
-Simple wallpaper span|
+1.1 Simple wallpaper span|
 ![](https://raw.githubusercontent.com/wiki/hhannine/superpaper/images/sunset-behind-moun-simple.png)|
-Wallpaper image
+1.2 Wallpaper image
 
-In the left column is shown for reference what the simple span looks like: it is just the original image cut up by display resolution and then shown on each display. This means that display pixel size is going to affect the shown image: larger pixels means the image is scaled up in size. Think of a 1080p laptop screen versus a 1080p TV: the image is split evenly between them and then scaled up immensely on the TV. Bezels are not taken into account and the image continues on the second display where it ended on the first one. This is what most multi monitor wallpaper tools do. If your displays are of the same size and resolution, aside from bezels, this issue does not affect you.
+In the first pair of images above is shown for reference what the simple span looks like: it is just the original image cut up by display resolution and then shown on each display. This means that display pixel size is going to affect the shown image: larger pixels means the image is scaled up in size. Think of a 1080p laptop screen versus a 1080p TV: the image is split evenly between them and then scaled up immensely on the TV. Bezels are not taken into account and the image continues on the second display where it ended on the first one. This is what most multi monitor wallpaper tools do. If your displays are of the same size and resolution, aside from bezels, this issue does not affect you.
 
 <!---
 ![](https://raw.githubusercontent.com/wiki/hhannine/superpaper/images/sunset-behind-moun-irl-ppi.jpg)             |  ![](https://raw.githubusercontent.com/wiki/hhannine/superpaper/images/sunset-behind-moun-ppi.png)
@@ -34,26 +34,26 @@ PPI+bezels advanced span  |  Wallpaper image
 
 ![](https://raw.githubusercontent.com/wiki/hhannine/superpaper/images/sunset-behind-moun-irl-ppi.jpg)|  
 :-------------------------:|
-PPI+bezels advanced span |
+2.1 Advanced span with pixel density and bezel corrections |
 ![](https://raw.githubusercontent.com/wiki/hhannine/superpaper/images/sunset-behind-moun-ppi.png)|
-Wallpaper image
+2.2 Wallpaper image
 
-In the middle column is shown what the wallpaper looks like when the pixel sizes are taken into account. The image is essentially divided between the screens to have "the same amount of image per unit length" and to do this the physical sizes and positions of the displays are needed. Superpaper attempts to detect the display sizes automatically and guesses what arrangement your monitors are in based on the topology of your desktop but you will need to adjust the display positions shown in the preview as necessary. In the upper image it can be seen that the image is not scaled up anymore on the right display and the wallpaper is aligned on the whole length of the display border. However, it looks like as if the image is bent; horizontal lines in the image are bent sharply at the display bezels. This happens because the displays are rotated to face the viewer/camera.
+In the next pair of images is shown what the wallpaper looks like when the pixel sizes and bezels are taken into account. The image is essentially divided between the screens to have "the same amount of image per unit length" and to do this the physical sizes and positions of the displays are needed. Superpaper attempts to detect the display sizes automatically and guesses what arrangement your monitors are in based on the topology of your desktop but you will need to adjust the display positions shown in the preview in the application as necessary. In the upper image 2.1 it can be seen that the image is not scaled up anymore on the right display and the wallpaper is aligned on the whole length of the display border. However, it looks like as if the image is bent; horizontal lines in the image are bent sharply at the display border. This happens because the displays are rotated to face the viewer/camera.
 
 <!---
 ![](https://raw.githubusercontent.com/wiki/hhannine/superpaper/images/sunset-behind-moun-irl-persp.jpg) |  ![](https://raw.githubusercontent.com/wiki/hhannine/superpaper/images/sunset-behind-moun-persp.png)
 :-------------------------:|:-------------------------:
-PPI+bezels+perspectives advanced span  |  Wallpaper image
+Advanced span with pixel density, bezel and perspective corrections  |  Wallpaper image
 -->
 
 
 ![](https://raw.githubusercontent.com/wiki/hhannine/superpaper/images/sunset-behind-moun-irl-persp.jpg)|  
 :-------------------------:|
-PPI+bezels+perspectives advanced span |
+3.1 Advanced span with pixel density, bezel and perspective corrections |
 ![](https://raw.githubusercontent.com/wiki/hhannine/superpaper/images/sunset-behind-moun-persp.png)|
-Wallpaper image
+3.2 Wallpaper image
 
-In the right column the bent lines are fixed by adjusting the perspective of the image on the display on the right. This is done by telling Superpaper where the viewer's head / camera is located respective to the displays and how the displays are tilted and swiveled relative to each other. In the above example image both of the displays are told to have been tilted 5 degrees up and the right display is swiveled 35 degrees counterclockwise around the left edge of that display. This creates an illusion that the wallpaper continues in the plane of the left display; as if the image is not rotated at all while the display of course is. In other words the image is made to look like it was on a single large display that is in the same plane as the left display and that continues behind the right display.
+In the third set of images the bent lines are fixed by adjusting the perspective of the image on the display on the right. This is done by telling Superpaper where the viewer's head / camera is located respective to the displays and how the displays are tilted and swiveled relative to each other. In the above example image both of the displays are told to have been tilted 5 degrees up and the right display is swiveled 35 degrees counterclockwise around the left edge of that display. This creates an illusion that the wallpaper continues in the plane of the left display; as if the image is not rotated at all while the display of course is. In other words the image is made to look like it was on a single large display that is in the same plane as the left display and that continues behind the right display.
 
 
 ## How to configure these features
